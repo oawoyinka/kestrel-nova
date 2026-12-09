@@ -119,7 +119,3 @@ evaluate.py           API-based evaluation runner
 results.csv           generated evaluation output
 .env.example          safe configuration template (no secrets)
 ```
-
-## Security notes
-
-No API keys, tokens, or passwords are stored in this repository. Configuration is read from environment variables. Do not commit `.env`. The supplied email addresses and policy content are fictional assessment data.
